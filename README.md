@@ -76,6 +76,14 @@ Games/
     └── tictactoe.js
 ```
 
+## 🧪 Tests
+
+```bash
+node --test tests/
+```
+
+Needs Node 22+ and Google Chrome or Chromium (set `CHROME_PATH` if it is not found; without a browser the tests are skipped). No npm install: the tests serve the folder and drive the real game pages in headless Chrome. They cover chess move generation on 7 standard positions (20, 48, 14, 6, 6, 41, 46 moves), en passant, castling through check, checkmate, stalemate and insufficient material; the tic-tac-toe AI never losing in all 569 games; two-player wins, draws and taken cells; and Color Memory scoring (1, 5, 14) and best score.
+
 ## 🎮 Keyboard Shortcuts
 
 On the home page, press:
