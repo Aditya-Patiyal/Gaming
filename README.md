@@ -106,3 +106,7 @@ Works best on modern browsers:
 - No server or internet connection required
 
 Enjoy playing! 🎉
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Aditya Patiyal
